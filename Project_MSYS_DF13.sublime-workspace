@@ -28,12 +28,12 @@
 	"buffers":
 	[
 		{
-			"file": "git_OpenGitHub.bat",
-			"file_size": 85,
-			"file_write_time": 134386427160141576,
+			"file": "git_PULL.BAT",
+			"file_size": 5326,
+			"file_write_time": 134386450198237537,
 			"settings":
 			{
-				"buffer_size": 82,
+				"buffer_size": 5188,
 				"line_ending": "Windows"
 			}
 		}
@@ -307,25 +307,27 @@
 			[
 				{
 					"buffer": 0,
-					"file": "git_OpenGitHub.bat",
+					"file": "git_PULL.BAT",
 					"selected": true,
 					"semi_transient": true,
 					"settings":
 					{
-						"buffer_size": 82,
+						"buffer_size": 5188,
 						"regions":
 						{
 						},
 						"selection":
 						[
 							[
-								0,
-								0
+								651,
+								651
 							]
 						],
 						"settings":
 						{
-							"syntax": "Packages/Batch File/Batch File.sublime-syntax"
+							"syntax": "Packages/Batch File/Batch File.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
 						},
 						"translation.x": 0.0,
 						"translation.y": 0.0,
